@@ -1,0 +1,9 @@
+{
+  "id": "defuddle-transcript-fallback",
+  "name": "Defuddle Transcript Fallback",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Append Defuddle YouTube transcripts to Web Clipper notes when they are missing.",
+  "author": "Codex",
+  "isDesktopOnly": false
+}
